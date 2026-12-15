@@ -68,55 +68,26 @@
 
 ## 📌 Projects
 
-<table>
-<tr>
-<td width="50%" align="center">
-
-### 📬 [Distributed Job Queue](https://github.com/HarshitSharma14/Distributed-job-queue)
-![Python](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+### 📬 Distributed Job Queue
+[![Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HarshitSharma14/Distributed-job-queue)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-Reliable job execution under worker crashes and duplicate delivery.
+- Architected and deployed separate **API, worker, scheduler and recovery** services on an Oracle Cloud VM, with Admin, Producer and Worker workflows to publish jobs and monitor queue health.
+- PostgreSQL as source of truth, Redis for delivery, and a **transactional outbox** to prevent job loss when publication fails.
+- **Idempotency, attempt fencing, leases, heartbeats, retries and dead-letter queues** for at-least-once execution under worker crashes and duplicate delivery.
 
-| | |
-|---|---|
-| 🔹 | Separate **API, worker, scheduler & recovery** services on an Oracle Cloud VM |
-| 🔹 | Admin, Producer & Worker workflows to publish jobs and monitor queue health |
-| 🔹 | PostgreSQL as source of truth, Redis for delivery, **transactional outbox** to prevent job loss |
-| 🔹 | Idempotency, attempt fencing, leases, heartbeats, retries & dead-letter queues for at-least-once execution |
-
-</td>
-<td width="50%" align="center">
-
-### ⚖️ [Legalos](https://github.com/prasenjitb-cloud/legalos) (ongoing)
-![RAG](https://img.shields.io/badge/Agentic%20RAG-0ea5e9?style=for-the-badge)
+### ⚖️ Legalos (ongoing)
+[![Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prasenjitb-cloud/legalos)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
 
-Legal research assistant over Indian statutory documents.
-
-| | |
-|---|---|
-| 🔹 | **LangGraph** agentic RAG decomposing multi-issue queries into specialized retrieval + answer workflows |
-| 🔹 | Hybrid retrieval: BM25 + dense vectors with **Reciprocal Rank Fusion**, plus Act/section-level retrieval |
-| 🔹 | LLM-as-a-judge eval framework with batch testing |
-| 🔹 | Benchmark improved **33.93% → 58.79%** |
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-### 🏗️ Multi-tenant CRM — SiteGuru (internship)
-![SaaS](https://img.shields.io/badge/Multi--tenant%20SaaS-7C3AED?style=for-the-badge)
-![Vue](https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-
-Configurable roles, hierarchies, workflows & permissions · SQL schemas for tenant isolation across **65+ interlinked tables** · role-based dashboards, audit logs and server-rendered customizable pages.
-
-</td>
-</tr>
-</table>
+- Architected an **agentic RAG system** with LangGraph, decomposing multi-issue legal queries into specialized retrieval and answer workflows over Indian statutory documents.
+- **Hybrid retrieval**: BM25 + dense vectors with Reciprocal Rank Fusion, plus hierarchical Act and section-level retrieval.
+- Built an **LLM-as-a-judge evaluation framework** with batch testing; benchmark improved from **33.93% to 58.79%**.
 
 ---
 
