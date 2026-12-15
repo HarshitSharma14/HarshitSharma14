@@ -91,13 +91,6 @@
 
 ---
 
-## 🏆 Achievements
-
-- 🟢 **Pupil** on Codeforces (peak rating **1218**) · peak LeetCode rating **1695**
-- 🎓 **AIR 15,604** in JEE Advanced 2023 (top 9%)
-
----
-
 ## 📊 GitHub Stats
 
 <img src="https://github-readme-stats.vercel.app/api?username=HarshitSharma14&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=34d399&text_color=c9d1d9" height="155"/>
