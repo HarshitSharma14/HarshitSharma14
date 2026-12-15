@@ -87,7 +87,7 @@
 
 ## 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=HarshitSharma14&show_icons=true&include_all_commits=true&v=2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=34d399&text_color=c9d1d9" height="155"/>
+<img src="https://github-readme-stats.vercel.app/api?username=HarshitSharma14&show_icons=true&v=2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=34d399&text_color=c9d1d9" height="155"/>
 <img src="https://streak-stats.demolab.com?user=HarshitSharma14&v=2&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=f472b6&currStreakLabel=a78bfa" height="155"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshitSharma14&v=2&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" height="155"/>
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=HarshitSharma14&v=2&theme=tokyo-night&hide_border=true&bg_color=0d1117" height="155"/>
