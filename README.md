@@ -60,12 +60,6 @@
 
 ---
 
-## 🎓 Education
-
-**IIIT Sri City** — B.Tech in Artificial Intelligence & Data Science (Aug 2023 – Jun 2027) · CGPA 8.3
-
----
-
 ## 📌 Projects
 
 ### 📬 Distributed Job Queue
