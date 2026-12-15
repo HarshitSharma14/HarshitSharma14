@@ -91,21 +91,6 @@
 
 ---
 
-## 🌐 Open Source
-
-<table>
-<tr>
-<td align="center">
-
-### ⚖️ Legalos — 20+ merged PRs
-Contributed across the RAG pipeline, chunking, retrieval and evaluation — [see PRs](https://github.com/prasenjitb-cloud/legalos/pulls?q=is%3Apr+author%3AHarshitSharma14+is%3Amerged)
-
-</td>
-</tr>
-</table>
-
----
-
 ## 🏆 Achievements
 
 - 🟢 **Pupil** on Codeforces (peak rating **1218**) · peak LeetCode rating **1695**
